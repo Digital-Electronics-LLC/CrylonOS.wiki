@@ -1,3 +1,3 @@
 "we make software"
 
--Digital Electronics
+-Digital Electronics Team
